@@ -1,0 +1,14 @@
+
+ • Building package winring
+From https://gitlab.com/warsaw/winring
+Updating /mnt/store/melpa/working/winring/
+Checking out e1ffacae7b4f2642d67898e643a5a47571bcfa25
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/winring/
+  to /tmp/winring-XvrNyt/winring-20260826.7/
+    winring.el -> winring.el
+Created winring-20260826.7.tar containing:
+  winring-20260826.7/
+  winring-20260826.7/winring-pkg.el
+  winring-20260826.7/winring.el
+Built winring in 6.310s, finished at 2026-12-02T15:39:34+0000

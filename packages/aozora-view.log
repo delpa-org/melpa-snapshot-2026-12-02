@@ -1,0 +1,16 @@
+
+ • Building package aozora-view
+From https://github.com/kawabata/aozora-view
+Updating /mnt/store/melpa/working/aozora-view/
+Checking out b0390616d19e45f15f9a2f5d5688274831e721fd
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/aozora-view/
+  to /tmp/aozora-view-wHolLW/aozora-view-20140310.1317/
+    aozora-view.el -> aozora-view.el
+    aozora_gaiji_chuki.txt -> aozora_gaiji_chuki.txt
+Created aozora-view-20140310.1317.tar containing:
+  aozora-view-20140310.1317/
+  aozora-view-20140310.1317/aozora-view-pkg.el
+  aozora-view-20140310.1317/aozora-view.el
+  aozora-view-20140310.1317/aozora_gaiji_chuki.txt
+Built aozora-view in 3.349s, finished at 2026-12-02T18:39:53+0000

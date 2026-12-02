@@ -1,0 +1,34 @@
+
+ • Building package sleek-modeline
+From https://github.com/abidanBrito/sleek-modeline
+Updating /mnt/store/melpa/working/sleek-modeline/
+Checking out 56429fb2a8116de3df2bfb978187422d8d94ce48
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/sleek-modeline/
+  to /tmp/sleek-modeline-ipmMLK/sleek-modeline-20261124.2019/
+    sleek-modeline-buffer.el -> sleek-modeline-buffer.el
+    sleek-modeline-core.el -> sleek-modeline-core.el
+    sleek-modeline-diagnostics.el -> sleek-modeline-diagnostics.el
+    sleek-modeline-encoding.el -> sleek-modeline-encoding.el
+    sleek-modeline-line-ending.el -> sleek-modeline-line-ending.el
+    sleek-modeline-lsp.el -> sleek-modeline-lsp.el
+    sleek-modeline-major-mode.el -> sleek-modeline-major-mode.el
+    sleek-modeline-modal.el -> sleek-modeline-modal.el
+    sleek-modeline-project.el -> sleek-modeline-project.el
+    sleek-modeline-vc.el -> sleek-modeline-vc.el
+    sleek-modeline.el -> sleek-modeline.el
+Created sleek-modeline-20261124.2019.tar containing:
+  sleek-modeline-20261124.2019/
+  sleek-modeline-20261124.2019/sleek-modeline-buffer.el
+  sleek-modeline-20261124.2019/sleek-modeline-core.el
+  sleek-modeline-20261124.2019/sleek-modeline-diagnostics.el
+  sleek-modeline-20261124.2019/sleek-modeline-encoding.el
+  sleek-modeline-20261124.2019/sleek-modeline-line-ending.el
+  sleek-modeline-20261124.2019/sleek-modeline-lsp.el
+  sleek-modeline-20261124.2019/sleek-modeline-major-mode.el
+  sleek-modeline-20261124.2019/sleek-modeline-modal.el
+  sleek-modeline-20261124.2019/sleek-modeline-pkg.el
+  sleek-modeline-20261124.2019/sleek-modeline-project.el
+  sleek-modeline-20261124.2019/sleek-modeline-vc.el
+  sleek-modeline-20261124.2019/sleek-modeline.el
+Built sleek-modeline in 3.795s, finished at 2026-12-02T15:28:26+0000

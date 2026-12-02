@@ -1,0 +1,14 @@
+
+ • Building package cargo-transient
+From https://github.com/peterstuart/cargo-transient
+Updating /mnt/store/melpa/working/cargo-transient/
+Checking out a1fac6ce76d32317fd9f6bcdcc86fca46460c709
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/cargo-transient/
+  to /tmp/cargo-transient-fD8arp/cargo-transient-20260718.1155/
+    cargo-transient.el -> cargo-transient.el
+Created cargo-transient-20260718.1155.tar containing:
+  cargo-transient-20260718.1155/
+  cargo-transient-20260718.1155/cargo-transient-pkg.el
+  cargo-transient-20260718.1155/cargo-transient.el
+Built cargo-transient in 5.374s, finished at 2026-12-02T18:45:03+0000

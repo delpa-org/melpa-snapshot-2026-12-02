@@ -1,0 +1,14 @@
+
+ • Building package yari
+From https://github.com/hron/yari.el
+Updating /mnt/store/melpa/working/yari/
+Checking out de61285ceb21f56c29f4be12e2e65b2aa2bccf56
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/yari/
+  to /tmp/yari-uqzzLo/yari-20250120.851/
+    yari.el -> yari.el
+Created yari-20250120.851.tar containing:
+  yari-20250120.851/
+  yari-20250120.851/yari-pkg.el
+  yari-20250120.851/yari.el
+Built yari in 3.089s, finished at 2026-12-02T15:40:53+0000

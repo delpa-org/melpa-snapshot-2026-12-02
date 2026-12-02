@@ -1,0 +1,14 @@
+
+ • Building package ordinal
+From https://github.com/zonuexe/ordinal.el
+Updating /mnt/store/melpa/working/ordinal/
+Checking out a7f378306290b6807fb6b87cee3ef79b31cec711
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/ordinal/
+  to /tmp/ordinal-O08llY/ordinal-20210519.1442/
+    ordinal.el -> ordinal.el
+Created ordinal-20210519.1442.tar containing:
+  ordinal-20210519.1442/
+  ordinal-20210519.1442/ordinal-pkg.el
+  ordinal-20210519.1442/ordinal.el
+Built ordinal in 5.202s, finished at 2026-12-02T19:32:20+0000

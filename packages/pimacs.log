@@ -1,0 +1,45 @@
+
+ • Building package pimacs
+From https://github.com/ananthakumaran/pimacs.el
+Updating /mnt/store/melpa/working/pimacs/
+Checking out 3ae066bc3fc260e437ecc43e14ff96c53d273f27
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/pimacs/
+  to /tmp/pimacs-ZyC9gv/pimacs-20261125.1139/
+    pimacs-agent.el -> pimacs-agent.el
+    pimacs-chat.el -> pimacs-chat.el
+    pimacs-core.el -> pimacs-core.el
+    pimacs-doctor.el -> pimacs-doctor.el
+    pimacs-edit.el -> pimacs-edit.el
+    pimacs-markdown-table.el -> pimacs-markdown-table.el
+    pimacs-markdown.el -> pimacs-markdown.el
+    pimacs-search.el -> pimacs-search.el
+    pimacs-section.el -> pimacs-section.el
+    pimacs-session.el -> pimacs-session.el
+    pimacs-state-line.el -> pimacs-state-line.el
+    pimacs-ui.el -> pimacs-ui.el
+    pimacs-utils.el -> pimacs-utils.el
+    pimacs.el -> pimacs.el
+    pimacs.info -> pimacs.info
+    pimacs.texi -> pimacs.texi
+Generating pimacs.info
+Created pimacs-20261125.1139.tar containing:
+  pimacs-20261125.1139/
+  pimacs-20261125.1139/dir
+  pimacs-20261125.1139/pimacs-agent.el
+  pimacs-20261125.1139/pimacs-chat.el
+  pimacs-20261125.1139/pimacs-core.el
+  pimacs-20261125.1139/pimacs-doctor.el
+  pimacs-20261125.1139/pimacs-edit.el
+  pimacs-20261125.1139/pimacs-markdown-table.el
+  pimacs-20261125.1139/pimacs-markdown.el
+  pimacs-20261125.1139/pimacs-pkg.el
+  pimacs-20261125.1139/pimacs-search.el
+  pimacs-20261125.1139/pimacs-section.el
+  pimacs-20261125.1139/pimacs-session.el
+  pimacs-20261125.1139/pimacs-state-line.el
+  pimacs-20261125.1139/pimacs-ui.el
+  pimacs-20261125.1139/pimacs-utils.el
+  pimacs-20261125.1139/pimacs.el
+  pimacs-20261125.1139/pimacs.info
+Built pimacs in 6.840s, finished at 2026-12-02T15:19:35+0000

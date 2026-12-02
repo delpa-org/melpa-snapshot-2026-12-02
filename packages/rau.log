@@ -1,0 +1,27 @@
+
+ • Building package rau
+From https://github.com/thkoch2001/rau
+Updating /mnt/store/melpa/working/rau/
+Checking out 70da6765c6387278c06dd26e9e58decfa24f7c2a
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/rau/
+  to /tmp/rau-hXYDKL/rau-20261201.1412/
+    rau.el -> rau.el
+    rau-lib.el -> rau-lib.el
+    rau-be.el -> rau-be.el
+    protocol/river-layer-shell-v1.xml -> protocol/river-layer-shell-v1.xml
+    protocol/river-window-management-v1.xml -> protocol/river-window-management-v1.xml
+    protocol/river-xkb-bindings-v1.xml -> protocol/river-xkb-bindings-v1.xml
+    protocol/wayland.xml -> protocol/wayland.xml
+Created rau-20261201.1412.tar containing:
+  rau-20261201.1412/
+  rau-20261201.1412/protocol/
+  rau-20261201.1412/protocol/river-layer-shell-v1.xml
+  rau-20261201.1412/protocol/river-window-management-v1.xml
+  rau-20261201.1412/protocol/river-xkb-bindings-v1.xml
+  rau-20261201.1412/protocol/wayland.xml
+  rau-20261201.1412/rau-be.el
+  rau-20261201.1412/rau-lib.el
+  rau-20261201.1412/rau-pkg.el
+  rau-20261201.1412/rau.el
+Built rau in 3.300s, finished at 2026-12-02T15:23:10+0000

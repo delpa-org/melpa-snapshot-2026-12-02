@@ -1,0 +1,14 @@
+
+ • Building package popup-switcher
+From https://github.com/kostafey/popup-switcher
+Updating /mnt/store/melpa/working/popup-switcher/
+Checking out 94e01b9ea7970e86ed0f2fbeaa8cd320b60ae821
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/popup-switcher/
+  to /tmp/popup-switcher-YV98Uf/popup-switcher-20210402.1208/
+    popup-switcher.el -> popup-switcher.el
+Created popup-switcher-20210402.1208.tar containing:
+  popup-switcher-20210402.1208/
+  popup-switcher-20210402.1208/popup-switcher-pkg.el
+  popup-switcher-20210402.1208/popup-switcher.el
+Built popup-switcher in 2.751s, finished at 2026-12-02T15:20:35+0000

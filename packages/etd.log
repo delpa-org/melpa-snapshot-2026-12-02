@@ -1,0 +1,14 @@
+
+ • Building package etd
+From https://github.com/emacsfodder/etd
+Updating /mnt/store/melpa/working/etd/
+Checking out 65f713935c9d2598f6fa4674bf2bdac2169005a9
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/etd/
+  to /tmp/etd-vdXlnJ/etd-20230711.547/
+    etd.el -> etd.el
+Created etd-20230711.547.tar containing:
+  etd-20230711.547/
+  etd-20230711.547/etd-pkg.el
+  etd-20230711.547/etd.el
+Built etd in 3.527s, finished at 2026-12-02T19:00:26+0000

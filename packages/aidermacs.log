@@ -1,0 +1,24 @@
+
+ • Building package aidermacs
+From https://github.com/MatthewZMD/aidermacs
+Updating /mnt/store/melpa/working/aidermacs/
+Checking out e362cb00219f9813df589c663861111824833832
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/aidermacs/
+  to /tmp/aidermacs-8ZN7Hl/aidermacs-20261120.651/
+    aidermacs-backend-comint.el -> aidermacs-backend-comint.el
+    aidermacs-backend-vterm.el -> aidermacs-backend-vterm.el
+    aidermacs-backends.el -> aidermacs-backends.el
+    aidermacs-models.el -> aidermacs-models.el
+    aidermacs-output.el -> aidermacs-output.el
+    aidermacs.el -> aidermacs.el
+Created aidermacs-20261120.651.tar containing:
+  aidermacs-20261120.651/
+  aidermacs-20261120.651/aidermacs-backend-comint.el
+  aidermacs-20261120.651/aidermacs-backend-vterm.el
+  aidermacs-20261120.651/aidermacs-backends.el
+  aidermacs-20261120.651/aidermacs-models.el
+  aidermacs-20261120.651/aidermacs-output.el
+  aidermacs-20261120.651/aidermacs-pkg.el
+  aidermacs-20261120.651/aidermacs.el
+Built aidermacs in 4.810s, finished at 2026-12-02T18:38:56+0000

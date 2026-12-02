@@ -1,0 +1,14 @@
+
+ • Building package arxiv-citation
+From https://gitlab.com/slotThe/arxiv-citation
+Updating /mnt/store/melpa/working/arxiv-citation/
+Checking out a55cc92cf61b1f48cc8a97d6ae97f4d612619804
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/arxiv-citation/
+  to /tmp/arxiv-citation-u8rBmR/arxiv-citation-20261030.1126/
+    arxiv-citation.el -> arxiv-citation.el
+Created arxiv-citation-20261030.1126.tar containing:
+  arxiv-citation-20261030.1126/
+  arxiv-citation-20261030.1126/arxiv-citation-pkg.el
+  arxiv-citation-20261030.1126/arxiv-citation.el
+Built arxiv-citation in 4.667s, finished at 2026-12-02T18:40:18+0000

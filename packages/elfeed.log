@@ -1,0 +1,35 @@
+
+ • Building package elfeed
+From https://github.com/emacs-elfeed/elfeed
+Updating /mnt/store/melpa/working/elfeed/
+Checking out d76d43699a1348077bada2c4a313f256f8b377c3
+Warning: elfeed :files spec is equivalent to the default
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/elfeed/
+  to /tmp/elfeed-sebfeP/elfeed-20261114.2045/
+    elfeed-csv.el -> elfeed-csv.el
+    elfeed-curl.el -> elfeed-curl.el
+    elfeed-db.el -> elfeed-db.el
+    elfeed-lib.el -> elfeed-lib.el
+    elfeed-link.el -> elfeed-link.el
+    elfeed-log.el -> elfeed-log.el
+    elfeed-search.el -> elfeed-search.el
+    elfeed-show.el -> elfeed-show.el
+    elfeed-tree.el -> elfeed-tree.el
+    elfeed.el -> elfeed.el
+    xml-query.el -> xml-query.el
+Created elfeed-20261114.2045.tar containing:
+  elfeed-20261114.2045/
+  elfeed-20261114.2045/elfeed-csv.el
+  elfeed-20261114.2045/elfeed-curl.el
+  elfeed-20261114.2045/elfeed-db.el
+  elfeed-20261114.2045/elfeed-lib.el
+  elfeed-20261114.2045/elfeed-link.el
+  elfeed-20261114.2045/elfeed-log.el
+  elfeed-20261114.2045/elfeed-pkg.el
+  elfeed-20261114.2045/elfeed-search.el
+  elfeed-20261114.2045/elfeed-show.el
+  elfeed-20261114.2045/elfeed-tree.el
+  elfeed-20261114.2045/elfeed.el
+  elfeed-20261114.2045/xml-query.el
+Built elfeed in 3.809s, finished at 2026-12-02T18:56:59+0000

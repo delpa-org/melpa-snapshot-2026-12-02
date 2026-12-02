@@ -1,0 +1,14 @@
+
+ • Building package cc-cedict
+From https://github.com/xuchunyang/cc-cedict.el
+Updating /mnt/store/melpa/working/cc-cedict/
+Checking out 4b30010f98b34c7e1b3a3c327f9be0851ef83641
+Copying files (->) and directories (=>)
+  from /mnt/store/melpa/working/cc-cedict/
+  to /tmp/cc-cedict-bwgv9B/cc-cedict-20241221.1256/
+    cc-cedict.el -> cc-cedict.el
+Created cc-cedict-20241221.1256.tar containing:
+  cc-cedict-20241221.1256/
+  cc-cedict-20241221.1256/cc-cedict-pkg.el
+  cc-cedict-20241221.1256/cc-cedict.el
+Built cc-cedict in 4.786s, finished at 2026-12-02T18:45:28+0000
